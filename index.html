@@ -74,12 +74,12 @@ a:focus-visible{outline:3px solid var(--role);outline-offset:2px}
    lead : true = kartu lebih besar di paling atas
    grup : true = pakai ikon grup jika foto belum ada */
 const orang = [
-  { nama:"Azhar Kadim",        peran:"Kepala Laboratorium",  foto:"foto/azhar.jpg",   wa:"6281200000001", lead:true },
-  { nama:"Rifandy",            peran:"Laboran",              foto:"foto/rifandy.jpg", wa:"6281200000002" },
-  { nama:"Ka' Fajar",          peran:"Asisten Laboratorium", foto:"foto/fajar.jpg",   wa:"6281200000003" },
-  { nama:"Ka' Ain",            peran:"Asisten Laboratorium", foto:"foto/ain.jpg",     wa:"6281200000004" },
-  { nama:"Ka' Nazwa",          peran:"Asisten Laboratorium", foto:"foto/nazwa.jpg",   wa:"6281200000005" },
-  { nama:"Grup Ketua Tingkat", peran:"Asisten Laboratorium", foto:"foto/grup.jpg",    wa:"6281200000006", grup:true }
+  { nama:"Azhar Kadim",        peran:"Kepala Laboratorium",  foto:"foto/azhar.jpg",   wa:"6282188933534", lead:true },
+  { nama:"Rifandy",            peran:"Laboran",              foto:"foto/rifandy.jpg", wa:"6285240008456" },
+  { nama:"Ka' Fajar",          peran:"Asisten Laboratorium", foto:"foto/fajar.jpg",   wa:"6282292442438" },
+  { nama:"Ka' Ain",            peran:"Asisten Laboratorium", foto:"foto/ain.jpg",     wa:"6282226852374" },
+  { nama:"Ka' Nazwa",          peran:"Asisten Laboratorium", foto:"foto/nazwa.jpg",   wa:"6281342903312" },
+  { nama:"Grup Ketua Tingkat", peran:"Asisten Laboratorium", foto:"foto/grup.jpg",    link:"https://chat.whatsapp.com/https://chat.whatsapp.com/DsRXbiUPO2l4B4oSEQF46w?s=cl&p=a&iam=2", grup:true }
 ];
 
 const pesan = "Halo, saya ingin bertanya tentang laboratorium.";
@@ -104,7 +104,7 @@ orang.forEach(o => {
 
   const a = document.createElement("a");
   a.className = "wa"; a.textContent = "Chat WhatsApp";
-  a.href = "https://wa.me/" + o.wa + "?text=" + encodeURIComponent(pesan);
+  a.href = o.link ? o.link : "https://wa.me/" + o.wa + "?text=" + encodeURIComponent(pesan);
   a.target = "_blank"; a.rel = "noopener";
   a.setAttribute("aria-label", "Chat WhatsApp dengan " + o.nama);
 
